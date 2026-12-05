@@ -1,0 +1,10 @@
+# Fase 5 - Evaluación Final POA (Fundamentos de Programación - 213022)
+
+**Estudiante:** Juan sebastian garcia
+**Problema seleccionado:** Problema 1 - Evaluación del nivel de compromiso de sesiones de clientes.
+
+## Descripción
+Solución en Python que almacena registros de sesiones de clientes en una matriz (`[ID del Cliente, Duración en segundos, Número de clics]`), clasifica cada sesión como **Alto**, **Medio** o **Bajo** mediante una función con condicionales (`if/elif/else`) y recorre los datos con un ciclo `for` para mostrar el resultado en consola[cite: 6, 7, 12].
+
+## Ubicación del código
+* `fase final/problema1_.py`
